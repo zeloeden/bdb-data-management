@@ -1,0 +1,11 @@
+{
+  "name": "bdb-data-management",
+  "version": "1.0.0",
+  "main": "launcher.js",
+  "scripts": {
+    "start": "electron launcher.js"
+  },
+  "dependencies": {
+    "electron": "^28.3.3"
+  }
+}

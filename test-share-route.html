@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Share Route</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .test-link {
+            display: inline-block;
+            background: #007bff;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 10px 5px;
+        }
+        .test-link:hover {
+            background: #0056b3;
+        }
+        .instructions {
+            background: #e7f3ff;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🧪 Test QR Code File Sharing</h1>
+        
+        <div class="instructions">
+            <h3>📋 Testing Steps:</h3>
+            <ol>
+                <li><strong>First:</strong> Go to your app and create a real share</li>
+                <li><strong>Then:</strong> Test the share links below</li>
+            </ol>
+        </div>
+
+        <h3>🔗 Test Share Links:</h3>
+        <p>These are example links - they won't work until you create real shares:</p>
+        
+        <a href="http://localhost:5173/share/test123" class="test-link">
+            Test Share 1
+        </a>
+        
+        <a href="http://localhost:5173/share/abc123def456" class="test-link">
+            Test Share 2
+        </a>
+        
+        <a href="http://localhost:5173/share/xyz789" class="test-link">
+            Test Share 3
+        </a>
+
+        <h3>✅ Expected Results:</h3>
+        <ul>
+            <li><strong>If share exists:</strong> You'll see the file share viewer</li>
+            <li><strong>If share doesn't exist:</strong> You'll see "Share Not Available"</li>
+            <li><strong>If route works:</strong> Page loads (even with error message)</li>
+            <li><strong>If route broken:</strong> 404 or blank page</li>
+        </ul>
+
+        <h3>🚀 Create Real Share:</h3>
+        <ol>
+            <li>Go to <a href="http://localhost:5173/" target="_blank">http://localhost:5173/</a></li>
+            <li>Login with: <code>Omar.T</code> / <code>Omar920#</code></li>
+            <li>Go to <strong>File Manager</strong></li>
+            <li>Upload a file</li>
+            <li>Click the <strong>share button</strong> (📤) next to the file</li>
+            <li>Create a share and copy the real link</li>
+        </ol>
+
+        <h3>📱 Test QR Code:</h3>
+        <p>After creating a share, you can generate a QR code and test it with your phone!</p>
+    </div>
+</body>
+</html>
